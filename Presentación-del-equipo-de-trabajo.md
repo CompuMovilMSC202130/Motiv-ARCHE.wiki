@@ -20,11 +20,19 @@ Juan Camilo González es ingenierio de sistemas egresado de la Pontificia Univer
 
 Juan Camilo es un amante de la natación, le gusta aprender de las nuevas tecnologías que van surgiendo en el tiempo, le gusta viajar a diferentes partes del mundo y le encanta escuchar música en sus tiempos libres. 
 
+#### Biografía de Ever Iván Lerma Gómez:
+
+![foto Iván](https://github.com/CompuMovilMSC202130/Motiv-ARCHE/blob/main/entregables/fotos/ilcoastguard.jpg)
+
+Ever Iván Lerma Gómez es un Oficial del cuerpo Ejecutivo de la Armada de Colombia en el grado de Teniente de Fragata, Ingeniero de Telecomunicaciones de la Universidad Militar Nueva Granada. Actualmente se encuentra realizando estudios de Maestría de Sistemas en Pontificia Universidad Javeriana.
+
+Iván Lerma es una persona amante de su nación, del mar, de la cultura propia que siempre esta en busca de recolectar el mayor conocimiento en beneficio de su institución y de su país.
+
 #### Biografía de Daniela Paola Beltrán Saavedra:
 
 #### Biografía de Frank Sebastián Franco:
 
-#### Biografía de Ever Iván Lerma:
+
 
 ## Entregables:
 1. Casos de uso
