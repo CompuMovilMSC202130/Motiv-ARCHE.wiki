@@ -26,7 +26,7 @@ Juan Camilo es un amante de la natación, le gusta aprender de las nuevas tecnol
 
 Ever Iván Lerma Gómez es un Oficial del cuerpo Ejecutivo de la Armada de Colombia en el grado de Teniente de Fragata, Ingeniero de Telecomunicaciones de la Universidad Militar Nueva Granada. Actualmente se encuentra realizando estudios de Maestría de Sistemas en Pontificia Universidad Javeriana.
 
-Iván Lerma es una persona amante de su nación, del mar, de la cultura propia que siempre esta en busca de recolectar el mayor conocimiento en beneficio de su institución y de su país.
+Iván Lerma es una persona amante de su nación, del mar, de la cultura y apasionado por la tecnología, siempre esta en busca de recolectar el mayor conocimiento en beneficio de su institución y de su país.
 
 #### Biografía de Daniela Paola Beltrán Saavedra:
 
