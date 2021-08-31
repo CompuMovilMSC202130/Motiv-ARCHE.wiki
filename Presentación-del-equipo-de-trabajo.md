@@ -29,6 +29,11 @@ Ever Iván Lerma Gómez es un Oficial del cuerpo Ejecutivo de la Armada de Colom
 Iván Lerma es una persona amante de su nación, del mar, de la cultura y apasionado por la tecnología, siempre esta en busca de recolectar el mayor conocimiento en beneficio de su institución y de su país.
 
 #### Biografía de Daniela Paola Beltrán Saavedra:
+![foto Daniela](https://github.com/CompuMovilMSC202130/Motiv-ARCHE/blob/main/entregables/fotos/WhatsApp%20Image%202021-08-31%20at%204.41.55%20PM.jpeg)
+
+Daniela Beltrán Saavedra es ingeniera de sistemas egresada de la Pontificia Universidad Javeriana. Actualmente se encuentra realizando estudios de Maestría de Sistemas en Pontificia Universidad Javeriana. 
+
+Daniela es un amante de los animales, le gusta aprender de las nuevas tecnologías.
 
 #### Biografía de Frank Sebastián Franco:
 
