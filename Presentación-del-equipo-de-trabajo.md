@@ -37,7 +37,9 @@ Daniela es un amante de los animales, le gusta aprender de las nuevas tecnologí
 
 #### Biografía de Frank Sebastián Franco:
 
+![Foto Frank](https://user-images.githubusercontent.com/11339840/131602709-8a50bf96-ec82-428d-94ca-259c4a85fbfc.jpg)
 
+Frank Sebastián Franco Hernández es Ingeniero de Sistemas egresado de la Pontificia Universidad Javeriana, actualmente cursando la Maestría en Ingeniería de Sistemas. Frank es amante de las nuevas tecnologías, de los videojuegos y de la literatura. 
 
 ## Entregables:
 1. Casos de uso
