@@ -41,6 +41,10 @@ Daniela es un amante de los animales, le gusta aprender de las nuevas tecnologí
 
 Frank Sebastián Franco Hernández es Ingeniero de Sistemas egresado de la Pontificia Universidad Javeriana, actualmente cursando la Maestría en Ingeniería de Sistemas. Frank es amante de las nuevas tecnologías, de los videojuegos y de la literatura. 
 
+#### Biografía de Carlos Salcedo Villadiego
+
+![foto Carlos](https://github.com/CompuMovilMSC202130/Motiv-ARCHE/blob/main/entregables/fotos/photo.jpg)
+
 ## Entregables:
 1. Casos de uso
    - [Diagrama casos de uso](https://github.com/CompuMovilMSC202130/Motiv-ARCHE/blob/main/entregables/tarea%20semana%204/casos.png)
