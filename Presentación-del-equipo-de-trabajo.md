@@ -11,6 +11,7 @@ Motiv-ARCHE
 * Daniela Paola Beltrán Saavedra
 * Frank Sebastián Franco
 * Ever Iván Lerma
+* Carlos Salcedo Villadiego
 
 #### Biografía de Juan Camilo González Vargas:
 
@@ -41,9 +42,9 @@ Daniela es un amante de los animales, le gusta aprender de las nuevas tecnologí
 
 Frank Sebastián Franco Hernández es Ingeniero de Sistemas egresado de la Pontificia Universidad Javeriana, actualmente cursando la Maestría en Ingeniería de Sistemas. Frank es amante de las nuevas tecnologías, de los videojuegos y de la literatura. 
 
-#### Biografía de Carlos Salcedo Villadiego
+#### Biografía de Carlos Salcedo Villadiego:
 
-![foto Carlos](https://github.com/CompuMovilMSC202130/Motiv-ARCHE/blob/main/entregables/fotos/photo.jpg)
+![foto Carlos](https://github.com/CompuMovilMSC202130/Motiv-ARCHE/blob/main/entregables/fotos/photo1_opt.jpg)
 
 Carlos es Bioingeniero egresado de la universidad El Bosque y actualmente se encuentra realizando la Maestría de Bioingeniería. Le interesa mucho el poder solucionar problemas de la vida diaria relacionados en el sector salud y eso se debe a que al final de la secundaria quiso ser médico, pero decidió ver las cosas de una manera un poco distintas, por eso es lo que es ahora. Le gusta la impresión 3D y los deportes en general.
 
