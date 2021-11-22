@@ -53,7 +53,7 @@ Carlos es Bioingeniero egresado de la universidad El Bosque y actualmente se enc
    - [Diagrama casos de uso](https://github.com/CompuMovilMSC202130/Motiv-ARCHE/blob/main/entregables/tarea%20semana%204/casos.png)
    - [Archivo word explicación casos de uso](https://github.com/CompuMovilMSC202130/Motiv-ARCHE/blob/main/entregables/tarea%20semana%204/motiv-arche.docx)
 2. Diagrama de clases
-   - [Diagrama de clases inicial](https://github.com/CompuMovilMSC202130/Motiv-ARCHE/blob/main/entregables/tarea%20semana%204/diagrama.png)
+   - [Diagrama de clases inicial](https://github.com/CompuMovilMSC202130/Motiv-ARCHE/blob/main/entregables/Tercera%20entrega/Clase%20UML%20v2.png)
 3. Lean Canvas
    - [Lean Canvas](https://github.com/CompuMovilMSC202130/Motiv-ARCHE/blob/main/entregables/tarea%20semana%204/canvas.docx)
 4. Prototipo de baja fidelidad
